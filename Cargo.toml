@@ -1,0 +1,27 @@
+[package]
+name = "pFold"
+version = "0.1.0"
+edition = "2021"
+authors = ["Zac Elston"]
+description = "Universal protein misfolding simulator based on stella-nova framework"
+license = "MIT"
+
+[dependencies]
+# Core stella-nova physics
+stella-nova = { path = "../UniForgeCore/stella-nova" }
+
+# Numerics
+nalgebra = "0.33"
+rand = "0.8"
+rand_distr = "0.4"
+rayon = "1.10"
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Analysis
+ndarray = "0.16"
+
+[dev-dependencies]
+criterion = "0.5"
